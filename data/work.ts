@@ -41,9 +41,20 @@ export const workItems: WorkItem[] = [
     technologies: ["Go", "OpenShift", "Linux", "Bash", "concurrency", "developer tooling"],
   },
   {
+    company: "Mercor",
+    role: "AI Engineer",
+    dates: "Jan – Apr 2026",
+    surfaceLine: "code model training and 42% lower p95 latency",
+    details: [
+      "Trained an RLHF pipeline for code language models with Hugging Face on 50K samples, improving pass@1 by 1%.",
+      "Optimized AWQ-quantized vLLM inference across eight A100 GPUs, reducing p95 latency by 42%.",
+    ],
+    technologies: ["RLHF", "Hugging Face", "vLLM"],
+  },
+  {
     company: "Caterpillar",
     role: "Machine Learning Intern",
-    dates: "Aug 2025 – Apr 2026",
+    dates: "Aug – Dec 2025",
     surfaceLine: "multi-horizon forecasting across 1M+ supply-chain records",
     details: [
       "Developed a PyTorch multi-horizon forecasting model on 1M+ supply-chain records, improving accuracy by 12%.",
@@ -51,17 +62,5 @@ export const workItems: WorkItem[] = [
       "Automated retraining with 4-week shadow validation and metric gates before rollout to 20 Angular dashboards.",
     ],
     technologies: ["PyTorch", "forecasting", "Docker", "Kubernetes", "Angular", "batched inference"],
-  },
-  {
-    company: "Creative Capital",
-    role: "Software Engineer Intern",
-    dates: "Jun – Aug 2025",
-    surfaceLine: "live market dashboards and an AI property Q&A layer",
-    details: [
-      "Shipped a React market dashboard with GraphQL, supporting ~500 live connections and 10K+ records.",
-      "Built AI property Q&A across 23 tools with Pydantic-validated outputs, serving 10K+ users.",
-      "Secured 40+ Express endpoints with JWT auth and Postgres RLS, validated by integration tests.",
-    ],
-    technologies: ["React", "GraphQL", "Pydantic", "Express", "JWT", "PostgreSQL"],
   },
 ];
