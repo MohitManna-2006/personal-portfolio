@@ -57,8 +57,8 @@ export function ScrollVideoHero() {
               Incoming Internships
             </dt>
             <dd className="mt-2 text-[var(--foreground)] font-medium text-[15px] md:text-[17px] tracking-[-0.01em]">
-              <span className="block">Spring ’27 · Tesla</span>
-              <span className="block">Summer ’27 · Millennium</span>
+              <span className="block whitespace-nowrap">Spring ’27 · Tesla</span>
+              <span className="block whitespace-nowrap">Summer ’27 · Millennium</span>
             </dd>
           </div>
         </dl>
