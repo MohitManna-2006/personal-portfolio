@@ -44,7 +44,7 @@ export const workItems: WorkItem[] = [
     company: "Mercor",
     role: "AI Engineer",
     dates: "Jan – Apr 2026",
-    surfaceLine: "training code models and cutting p95 inference latency by 42%",
+    surfaceLine: "code model training and 42% lower p95 latency",
     details: [
       "Trained an RLHF pipeline for code language models with Hugging Face on 50K samples, improving pass@1 by 1%.",
       "Optimized AWQ-quantized vLLM inference across eight A100 GPUs, reducing p95 latency by 42%.",
