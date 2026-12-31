@@ -19,6 +19,16 @@ export const workItems: WorkItem[] = [
     technologies: ["equities", "trading tech", "applied AI", "NYC"],
   },
   {
+    company: "Tesla",
+    role: "Incoming Machine Learning Engineer Intern",
+    dates: "Spring 2027",
+    surfaceLine: "machine learning for Robotaxi fleet optimization",
+    details: [
+      "Joining Tesla in Palo Alto, CA, in Spring 2027 to work on machine learning for Robotaxi fleet optimization.",
+    ],
+    technologies: ["ML", "Robotaxi", "fleet optimization"],
+  },
+  {
     company: "IBM",
     role: "Software Engineer Intern",
     dates: "May – Aug 2026",
